@@ -1,7 +1,5 @@
 #include "../include/is_clean_num.h"
 
-using namespace std;
-
 bool is_clean_num(int num){
     if (num == 0) return true;
     if (num < 0) num = num * (-1);
