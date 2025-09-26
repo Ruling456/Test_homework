@@ -4,6 +4,7 @@ using namespace std;
 
 bool is_clean_num(int num){
     if (num == 0) return true;
+    if (num < 0) num = num * (-1);
 
     int d = num % 10;
     num /= 10;
